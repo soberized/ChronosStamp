@@ -19,7 +19,7 @@ Used for anti-forensic purposes
 ## Usage/Examples
 
 ```bash
-python timestomper.py
+python timestomp.py
 ```
 
 
